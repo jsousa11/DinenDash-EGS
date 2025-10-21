@@ -1,0 +1,5 @@
+FastAPI
+requests
+uvicorn
+pydantic
+numpy
